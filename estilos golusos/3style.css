@@ -1,0 +1,134 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #080808;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body  h1 {
+    margin: 0;
+    padding: 40px 20px 30px;
+    text-align: center;
+    color: #e63950;
+    font-size: 40px;
+    background-color: #000000;
+    border-bottom: 3px solid #b51f35;
+}
+.menu-topo {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding: 22px 6%;
+    background: #000000;
+}
+
+.menu-topo a {
+    color: #ffffff;
+    font-size: 16px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    padding: 10px 20px;
+    border: 1px solid #b51f35;
+    border-radius: 6px;
+    background: #111111;
+}
+
+.menu-topo a:hover {
+    color: #e63950;
+    border-color: #e63950;
+}
+
+.obras {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 45px 0;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 35px;
+}
+
+.obra {
+    display: block;
+    padding: 15px;
+
+    background-color: #121212;
+    border: 2px solid #3d1119;
+    border-radius: 12px;
+
+    color: #ffffff;
+    text-decoration: none;
+    text-align: center;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.obra:hover {
+    transform: translateY(-8px);
+    border-color: #e63950;
+    box-shadow: 0 0 22px rgba(230, 57, 80, 0.4);
+}
+
+.obra img {
+    display: block;
+    width: 100%;
+    height: 330px;
+
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.obra h2 {
+    margin: 18px 5px 5px;
+    color: #ffffff;
+    font-size: 21px;
+}
+
+.obra:hover h2 {
+    color: #e63950;
+}
+
+@media (max-width: 600px) {
+    body > h1 {
+        padding: 30px 15px;
+        font-size: 30px;
+    }
+
+    .obras {
+        width: 88%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+        padding: 30px 0;
+    }
+
+    .obra {
+        padding: 9px;
+    }
+
+    .obra img {
+        height: 230px;
+    }
+
+    .obra h2 {
+        font-size: 16px;
+    }
+}
+@media (max-width: 380px) {
+    .obras {
+        grid-template-columns: 1fr;
+    }
+
+    .obra img {
+        height: 350px;
+    }
+}
